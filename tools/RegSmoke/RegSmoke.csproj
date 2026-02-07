@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\RegistryManager.Fluent.Plugin\RegistryManager.Fluent.Plugin.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Blast.API" Version="1.0.1.4-beta" />
+    <PackageReference Include="Blast.Core" Version="1.0.1.4-beta" />
+  </ItemGroup>
+
+</Project>
